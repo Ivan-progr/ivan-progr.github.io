@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ivan Ricardo Gonçalves Ferreira — Desenvolvimento e Dados</title>
+<link rel="canonical" href="https://ivan-progr.github.io/">
+<meta property="og:title" content="Ivan Ricardo Gonçalves Ferreira — Desenvolvimento e Dados">
+<meta property="og:description" content="Conheça minha trajetória e meus projetos em desenvolvimento web e análise de dados.">
+<meta property="og:image" content="https://ivan-progr.github.io/capa.jpg">
+<meta property="og:url" content="https://ivan-progr.github.io/">
+<meta property="og:type" content="website">
+<meta name="description" content="Portfólio de Ivan Ricardo Gonçalves Ferreira, estudante de Ciência da Computação em Macaé. Projetos de desenvolvimento web e análise de dados.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:78px}body{margin:0;background:#060817;color:#f7f6ff;font:16px Arial,sans-serif;--l:#bc9aff;--g:#72e9be;--line:1px solid #ffffff24}
+a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}button{background:none;border:0;padding:0}a:hover,button:hover,nav .on{color:var(--l)}:focus-visible{outline:3px solid var(--g);outline-offset:5px}
+header,nav,.bar,.cta,footer,.row,.logo,.label,.tags,.skills{display:flex;align-items:center;gap:clamp(16px,3vw,54px)}
+header,.bar,footer,.row{justify-content:space-between}
+header{position:fixed;top:0;width:100%;height:78px;padding:0 6%;z-index:8;background:#060817ba;backdrop-filter:blur(16px);border-bottom:var(--line);font-size:.94rem}
+.logo{font:bold italic 32px Arial;letter-spacing:-3px;gap:2px}.logo b{color:var(--l)}.pill{border:1px solid #b9a7eb88;padding:12px 23px;border-radius:40px;display:inline-flex;align-items:center;gap:10px}.pill:hover{background:#352558;color:white}
+.menu{display:none}#inicio{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:max(100svh,735px);padding:116px 7% 126px;background:radial-gradient(ellipse at 73% 47%,#2c1558 0,transparent 45%),radial-gradient(ellipse at 95% 81%,#063333 0,transparent 32%),#060817}
+.art{position:absolute;width:min(53vw,80vh);right:3%;top:50%;translate:0 -50%;mix-blend-mode:screen;animation:float 9s ease-in-out infinite;transition:transform .6s;pointer-events:none;z-index:-1}
+@keyframes float{50%{margin-top:-13px;rotate:3deg}}
+.label,.bar,small{font: .8rem monospace;letter-spacing:.1em;text-transform:uppercase}
+.label{gap:13px;color:var(--l)}.label:before{content:"";height:1px;width:38px;background:currentColor}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(4rem,7.85vw,10rem);letter-spacing:-.076em;line-height:.92;margin:.32em 0 .29em -.045em}em{font:italic 1.12em/.87 Georgia,serif;color:var(--l);letter-spacing:-.065em}
+p{line-height:1.6;font-size:1.1rem;color:#c4c6db;max-width:56ch}p i{color:var(--l);margin:0 .32em;font-style:normal}.cta{margin-top:32px;gap:28px}.primary{background:#bba1ff;color:#100922;border:0;font-weight:bold;padding:16px 26px}.cta>a+a{border-bottom:1px solid var(--l);padding:6px 0}
+.bar{position:absolute;bottom:0;left:7%;right:7%;height:82px;border-top:var(--line);color:#c7c9dd}.bar span,.bar button{display:flex;align-items:center;gap:10px}.bar span:before{content:'';width:8px;height:8px;border-radius:100%;background:var(--g);box-shadow:0 0 14px var(--g)}.bar button{font:inherit;letter-spacing:inherit;text-transform:inherit}.bar b{color:var(--l);font-size:1rem}
+canvas{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen}
+section:not(#inicio),footer{margin:0 7%;padding:clamp(70px,9vw,150px) 0;border-top:var(--line)}
+h2{font-size:clamp(3rem,5.8vw,7rem);letter-spacing:-.065em;line-height:1.02;margin:28px 0 42px}
+.split,.grid{display:grid;grid-template-columns:1fr 1fr;gap:5vw}.timeline article{border-top:var(--line);padding:26px 0}small{color:var(--g)}h3,.row strong{font-size:clamp(1.4rem,2.1vw,2.5rem);letter-spacing:-.04em;margin:12px 0}.grid{gap:36px 2.5vw}.project{text-align:left;transition:transform .3s}.cover{aspect-ratio:1.7;display:grid;place-items:center;border-radius:18px;overflow:hidden;background:radial-gradient(at 80% 0%,var(--color),#101124);perspective:700px}
+.mock{width:74%;height:85%;align-self:end;background:#0c1021;box-shadow:0 16px 60px #0006;border:1px solid #fff4;border-radius:10px 10px 0 0;padding:5%;transform:rotateY(-12deg) rotateX(7deg) translateY(6%);transition:.5s;font-weight:bold;color:white;font-size:clamp(16px,2vw,32px)}
+.mock:before{display:block;content:"●  ●  ●";font:12px monospace;color:#ffffff88;border-bottom:var(--line);padding-bottom:4%;margin-bottom:7%}
+.chart{height:48%;display:flex;align-items:end;gap:3%;margin-top:4%;background:repeating-linear-gradient(#fff1 0 1px,transparent 1px 25%)}.chart i{flex:1;background:linear-gradient(var(--color),#fff1);border-radius:4px}
+.shop{font:italic clamp(1.8rem,4vw,5rem) Georgia;text-align:center;letter-spacing:-.06em;border:1px solid #ffffff63;outline:1px solid #fff4;outline-offset:6px;padding:7%;color:white;transition:.5s}.shop span{display:block;font:12px monospace;letter-spacing:.25em;margin-top:12px}
+.project:hover .mock,.project:hover .shop{transform:scale(1.06)}.row b{font:30px Arial;color:var(--l)}.project small{color:#bbc0d9}
+.skills,.tags{flex-wrap:wrap;gap:14px}.skills{margin:35px 0}.skills span,.tags span{display:flex;align-items:center;gap:13px;padding:14px 18px;border:var(--line);border-radius:12px}.skills b{font:bold 22px monospace;color:var(--l)}.skills span:nth-child(even) b{color:var(--g)}.skills span:hover{background:#14382f;transform:translateY(-5px)}.skills span{transition:.3s}
+body{background:radial-gradient(ellipse 100% 100% at left bottom,#251842,transparent 100%) left bottom / min(110%,1100px) clamp(380px,44vw,650px) no-repeat #060817}footer{padding:32px 0;font-size:.9rem}
+dialog{background:#101328;color:white;width:min(92%,620px);border:var(--line);border-radius:20px;padding:30px}dialog::backdrop{background:#010213cc;backdrop-filter:blur(10px)}dialog button{font-size:32px}dialog .cover{margin:18px 0}dialog .mock{font-size:1.3rem}.tags{margin-top:18px}.tags span{font-size:.9rem;padding:8px 12px}
+@media(max-width:850px){.split,.grid{grid-template-columns:1fr}.menu{display:block}nav{display:none}nav.open{display:grid;position:absolute;top:69px;left:0;width:100%;background:#101328;padding:24px 7%;gap:24px}header{height:69px}header .pill{margin-left:auto;padding:9px 17px}#inicio{display:flex;flex-direction:column;align-items:start;padding:110px 6% 76px;min-height:100svh}.art{position:relative;order:2;translate:none;right:auto;top:auto;width:min(86vw,410px);align-self:center;margin:16px 0;animation:none}h1{font-size:14.6vw}p{font-size:1rem}#inicio p i{display:none}#inicio p span{display:block}.bar,.label,small{font-size:.75rem}.bar{height:66px;letter-spacing:0}.cta{gap:20px;font-size:.94rem;margin-top:20px}.primary{padding:14px 20px}.mock{font-size:5vw}.shop{font-size:8vw}dialog{padding:18px}.skills span{padding:10px}.bar span{gap:6px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style><link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="poster.css">
+<body><header><a class="logo" href="#inicio" aria-label="Ivan Ferreira">IF<b>.</b></a><nav><a href="#inicio">Início</a><a href="#sobre">Sobre mim</a><a href="#projetos">Projetos</a><a href="#tecnologias">Tecnologias</a></nav><a href="#contato" class="pill">Contato</a><button class="menu" aria-expanded="false">Menu</button></header>
+<main>
+<section id="inicio">
+<div id="ambiente" aria-hidden="true"><video id="fundo" muted playsinline loop preload="metadata"></video></div>
+<div class="corner"><span class="dev"><svg aria-hidden="true" viewBox="0 0 32 24"><path d="m9 5-7 7 7 7m14-14 7 7-7 7M19 2l-6 20"/></svg>DEV</span><button id="motion"></button></div>
+<div class="scene">
+<h1 aria-label="IVAN RICARDO"><svg viewBox="0 0 1000 210" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="tinta" x2="95%" y2="65%"><stop stop-color="#fff"/><stop offset=".57" stop-color="#e6dbff"/><stop offset="1" stop-color="#b58aff"/></linearGradient>
+<clipPath id="perfil" clipPathUnits="objectBoundingBox"><path transform="scale(.00081367 .00065104)" d="M0 1536V1340L13 1290Q1 1100 117 1008Q220 924 350 880Q408 860 431 819L454 804L458 712Q442 680 439 622Q402 620 417 581L417 495Q422 461 448 484L427 413Q419 350 449 315Q469 264 520 231L556 206L600 188L642 178L683 187L724 195L769 216L797 240L822 268L851 309L862 348L870 388L864 451L843 530Q862 529 846 570L830 623Q844 676 815 672L781 733L761 781Q809 842 859 854L1080 918Q1151 938 1229 1051V1536Z"/></clipPath></defs>
+<g fill="url(#tinta)"><text x="0" y="204" textLength="392" lengthAdjust="spacingAndGlyphs">IVAN</text><text x="549" y="204" textLength="451" lengthAdjust="spacingAndGlyphs">RICARDO</text></g></svg></h1>
+<div class="portrait"><div><img src="ivan.webp" width="1229" height="1536" alt="Ivan Ricardo de óculos escuros, em preto e branco" fetchpriority="high"></div></div>
+</div>
+<div class="bar"><span>Macaé, RJ · Brasil</span><div class="secure"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2Q17 5 21 5v6Q21 18 12 22Q3 18 3 11V5Q7 5 12 2Z"/><path d="m8 12 3 3 5-6"/></svg>Segurança de dados</div></div></section>
+<section id="sobre" class="split"><div><div class="label">Sobre mim</div><h2>Da gestão de frotas <em>ao desenvolvimento.</em></h2>
+<p>Estudo Ciência da Computação na Estácio de Sá e trabalho no setor de frotas da Inova Infraestrutura. Acompanhando revisões e movimentações de materiais, aprendi como a qualidade dos registros influencia o planejamento da manutenção e das compras.</p>
+<p>Essa experiência orienta meus projetos. No StockTech, por exemplo, trabalhei na associação de cada saída de material ao veículo ou equipamento que o utilizou. Assim, a equipe pode consultar o histórico de consumo e identificar necessidades de reposição.</p></div>
+<div class="timeline">
+<article><small>Desde agosto de 2025 · Frotas</small>
+<h3><a class="company" href="https://inovainfraestrutura.com.br/" target="_blank" rel="noopener"><img src="inova.png" alt=""><span>Inova Infraestrutura LTDA<small>Site institucional</small></span></a></h3>
+<p>Como jovem aprendiz na área administrativa, acompanho a utilização de veículos e máquinas, organizo documentos e atualizo planilhas de manutenção preventiva. Também apoio o controle de materiais e as solicitações de compra.</p></article>
+<article><small>Atendimento e administração</small>
+<h3><a class="company" href="https://instagram.com/mib.gas" target="_blank" rel="noopener"><img src="mib.jpg" alt=""><span>Centro Automotivo Mib Gás<small>Instagram · @mib.gas</small></span></a></h3>
+<p>Atendo clientes e organizo informações sobre os serviços da oficina. Também participei da criação da identidade visual e desenvolvi o site para apresentar os serviços e facilitar o contato com a equipe.</p></article>
+<article><small>Desde julho de 2025 · Graduação</small><h3>Ciência da Computação</h3><p>Na Estácio de Sá, estudo lógica de programação, desenvolvimento web e comunicação entre clientes e servidores. Tenho interesse especial em análise e segurança de dados.</p></article></div></section>
+<section id="projetos"><div class="label">Portfólio</div><h2>Projetos <em>selecionados</em></h2><div class="gallery" role="region" aria-label="Galeria de projetos" aria-roledescription="carrossel">
+<div class="grid"></div><div class="controls"><button id="prev">Anterior</button><div id="pages"></div><button id="next">Próximo</button></div><div class="hint" aria-live="polite"></div></div></section>
+<section id="tecnologias"><div class="label">Tecnologias</div><h2>Desenvolvimento <em>&amp; dados</em></h2><div class="split"><div><h3>Programação e web</h3><p>Desenvolvo interfaces responsivas com HTML, CSS e JavaScript. Nos projetos acadêmicos, uso C, Java e Python para praticar algoritmos e estruturas de dados.</p><div class="skills"><span><b>&lt;/&gt;</b>HTML</span><span><b>#</b>CSS</span><span><b>JS</b>JavaScript</span><span><b>C</b>C</span><span><b>♨</b>Java</span></div></div><div><h3>Análise de dados</h3><p>Uso Excel e Google Planilhas para comparar leituras de uso dos equipamentos e acompanhar prazos de manutenção. Estudo Python e SQL para automatizar consultas e analisar dados.</p><div class="skills"><span><b>Py</b>Python</span><span><b>⛁</b>SQL</span><span><b>ƒx</b>Excel</span><span><b>▦</b>Google Planilhas</span></div></div></div></section>
+<section id="contato"><div class="label">Contato</div><h2>Vamos <em>conversar?</em></h2><p>Busco um estágio em desenvolvimento de software ou análise de dados. Para conversar sobre uma oportunidade ou conhecer melhor meus projetos, fale comigo pelo LinkedIn, por e-mail ou pelo WhatsApp.</p><div class="cta"><a class="contact-icon linkedin" aria-label="Abrir perfil de Ivan no LinkedIn" title="Abrir meu LinkedIn" href="https://br.linkedin.com/in/ivanricardo-gon-ferreira"><svg aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" rx="3" fill="#0a66c2"/><path fill="white" d="M3.55 8.98h3.54v11.39H3.55zM5.32 3.3a2.06 2.06 0 1 1 0 4.12 2.06 2.06 0 0 1 0-4.12zM9.31 8.98h3.4v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.25 2.37 4.25 5.44v6.24h-3.54v-5.54c0-1.32-.02-3.02-1.84-3.02-1.84 0-2.13 1.44-2.13 2.92v5.64H9.31z"/></svg></a>
+<a class="contact-icon gmail" aria-label="Enviar e-mail para ivanricardo.g.ferreira@gmail.com" title="ivanricardo.g.ferreira@gmail.com" href="mailto:ivanricardo.g.ferreira@gmail.com">
+<svg aria-hidden="true" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#fff"/>
+<path fill="#4285f4" d="M8 24v23q0 4 4 4h7V31z"/><path fill="#34a853" d="M56 24v23q0 4-4 4h-7V31z"/>
+<path fill="#ea4335" d="M19 17l13 10 13-10v14L32 41 19 31z"/><path fill="#c5221f" d="M8 24v-5a5 5 0 0 1 8-4l3 2v14z"/><path fill="#fbbc04" d="M56 24v-5a5 5 0 0 0-8-4l-3 2v14z"/></svg></a>
+<a class="contact-icon whatsapp" aria-label="Conversar pelo WhatsApp com Ivan no número (22) 99610-0411" title="WhatsApp · (22) 99610-0411" href="https://wa.me/5522996100411">
+<svg aria-hidden="true" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#13bc60"/>
+<path d="M14 42a21 21 0 1 1 8 8L11 53z" stroke="white" stroke-width="3.6" fill="none"/>
+<path fill="white" d="M24 20c-2 0-5 4-4 8 1 6 9 14 16 16 5 1 9-1 9-6 0-1-6-4-7-4s-3 4-4 4q-6-3-9-9c0-1 3-3 3-4l-2-5z"/></svg></a>
+</div></section>
+</main><footer>Ivan Ricardo Gonçalves Ferreira<a href="#inicio">Voltar ao início</a></footer>
+<dialog aria-labelledby="title"><div class="row"><h3 id="title"></h3><button aria-label="Fechar">×</button></div><div id="preview"></div><p></p><div class="tags"></div><button class="fold">Recolher projeto</button></dialog>
+<script src="app.js"></script><script src="arcade.js"></script></html>
