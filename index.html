@@ -35,10 +35,32 @@ h2{font-size:clamp(3rem,5.8vw,7rem);letter-spacing:-.065em;line-height:1.02;marg
 .skills,.tags{flex-wrap:wrap;gap:14px}.skills{margin:35px 0}.skills span,.tags span{display:flex;align-items:center;gap:13px;padding:14px 18px;border:var(--line);border-radius:12px}.skills b{font:bold 22px monospace;color:var(--l)}.skills span:nth-child(even) b{color:var(--g)}.skills span:hover{background:#14382f;transform:translateY(-5px)}.skills span{transition:.3s}
 body{background:radial-gradient(ellipse 100% 100% at left bottom,#251842,transparent 100%) left bottom / min(110%,1100px) clamp(380px,44vw,650px) no-repeat #060817}footer{padding:32px 0;font-size:.9rem}
 dialog{background:#101328;color:white;width:min(92%,620px);border:var(--line);border-radius:20px;padding:30px}dialog::backdrop{background:#010213cc;backdrop-filter:blur(10px)}dialog button{font-size:32px}dialog .cover{margin:18px 0}dialog .mock{font-size:1.3rem}.tags{margin-top:18px}.tags span{font-size:.9rem;padding:8px 12px}
-@media(max-width:850px){.split,.grid{grid-template-columns:1fr}.menu{display:block}nav{display:none}nav.open{display:grid;position:absolute;top:69px;left:0;width:100%;background:#101328;padding:24px 7%;gap:24px}header{height:69px}header .pill{margin-left:auto;padding:9px 17px}#inicio{display:flex;flex-direction:column;align-items:start;padding:110px 6% 76px;min-height:100svh}.art{position:relative;order:2;translate:none;right:auto;top:auto;width:min(86vw,410px);align-self:center;margin:16px 0;animation:none}h1{font-size:14.6vw}p{font-size:1rem}#inicio p i{display:none}#inicio p span{display:block}.bar,.label,small{font-size:.75rem}.bar{height:66px;letter-spacing:0}.cta{gap:20px;font-size:.94rem;margin-top:20px}.primary{padding:14px 20px}.mock{font-size:5vw}.shop{font-size:8vw}dialog{padding:18px}.skills span{padding:10px}.bar span{gap:6px}}
+@media(max-width:850px){.split,.grid{grid-template-columns:1fr}.menu{display:block;width:52px;min-height:44px;transition:color .2s}
+.menu[aria-expanded=true]{color:var(--l)}
+header nav{
+ display:grid;position:absolute;top:62px;right:6%;width:min(232px,88vw);
+ padding:10px;gap:0;max-height:calc(100svh - 74px);overflow:auto;
+ border:1px solid #c4acff38;border-radius:19px 8px 19px 19px;
+ background:linear-gradient(145deg,#151731,#0b0d23);box-shadow:0 18px 45px #02031860;
+ transform-origin:calc(100% - 26px) -28px;transform:scale(.04);
+ opacity:0;visibility:hidden;pointer-events:none;
+ transition:transform .25s cubic-bezier(.55,0,.9,.42),opacity .17s .08s,visibility 0s .25s
+}
+header nav.open{
+ visibility:visible;pointer-events:auto;opacity:1;transform:scale(1);
+ transition:transform .39s cubic-bezier(.18,.84,.25,1.04),opacity .15s,visibility 0s
+}
+header nav a{padding:14px 15px;border-radius:11px;opacity:0;transform:translate(8px,-4px);transition:opacity .1s,transform .15s}
+header nav a.on,header nav a:hover{background:#bb9aff14}
+header nav.open a{opacity:1;transform:none;transition:opacity .19s,transform .22s;transition-delay:.09s}
+header nav.open a:nth-child(2){transition-delay:.12s}
+header nav.open a:nth-child(3){transition-delay:.15s}
+header nav.open a:nth-child(4){transition-delay:.18s}
+@media(prefers-reduced-motion:reduce){header nav,header nav.open,header nav a,header nav.open a{transition:none}}
+header{height:69px}header .pill{margin-left:auto;padding:9px 17px}#inicio{display:flex;flex-direction:column;align-items:start;padding:110px 6% 76px;min-height:100svh}.art{position:relative;order:2;translate:none;right:auto;top:auto;width:min(86vw,410px);align-self:center;margin:16px 0;animation:none}h1{font-size:14.6vw}p{font-size:1rem}#inicio p i{display:none}#inicio p span{display:block}.bar,.label,small{font-size:.75rem}.bar{height:66px;letter-spacing:0}.cta{gap:20px;font-size:.94rem;margin-top:20px}.primary{padding:14px 20px}.mock{font-size:5vw}.shop{font-size:8vw}dialog{padding:18px}.skills span{padding:10px}.bar span{gap:6px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style><link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="poster.css">
-<body><header><a class="logo" href="#inicio" aria-label="Ivan Ferreira">IF<b>.</b></a><nav><a href="#inicio">Início</a><a href="#sobre">Sobre mim</a><a href="#projetos">Projetos</a><a href="#tecnologias">Tecnologias</a></nav><a href="#contato" class="pill">Contato</a><button class="menu" aria-expanded="false">Menu</button></header>
+<body><header><a class="logo" href="#inicio" aria-label="Ivan Ferreira">IF<b>.</b></a><nav id="navegacao"><a href="#inicio">Início</a><a href="#sobre">Sobre mim</a><a href="#projetos">Projetos</a><a href="#tecnologias">Tecnologias</a></nav><a href="#contato" class="pill">Contato</a><button class="menu" aria-controls="navegacao" aria-expanded="false">Menu</button></header>
 <main>
 <section id="inicio">
 <div id="ambiente" aria-hidden="true"><video id="fundo" muted playsinline loop preload="metadata"></video></div>
@@ -77,4 +99,23 @@ dialog{background:#101328;color:white;width:min(92%,620px);border:var(--line);bo
 </div></section>
 </main><footer>Ivan Ricardo Gonçalves Ferreira<a href="#inicio">Voltar ao início</a></footer>
 <dialog aria-labelledby="title"><div class="row"><h3 id="title"></h3><button aria-label="Fechar">×</button></div><div id="preview"></div><p></p><div class="tags"></div><button class="fold">Recolher projeto</button></dialog>
-<script src="app.js"></script><script src="arcade.js"></script></html>
+<script src="app.js"></script><script src="arcade.js"></script><script>
+(()=>{
+ const toggle=document.querySelector('.menu'),links=document.querySelector('header nav');
+ const close=()=>{links.classList.remove('open');toggle.setAttribute('aria-expanded','false')};
+ document.addEventListener('pointerdown',event=>{
+  if(!links.contains(event.target)&&!toggle.contains(event.target))close();
+ });
+ document.addEventListener('keydown',event=>{
+  if(!links.classList.contains('open'))return;
+  if(event.key==='Escape'){close();toggle.focus()}
+  if(event.key==='Tab'&&event.target===toggle&&!event.shiftKey){
+   event.preventDefault();links.querySelector('a').focus();
+  }
+ });
+ document.addEventListener('focusin',event=>{
+  if(!links.contains(event.target)&&event.target!==toggle)close();
+ });
+ matchMedia('(max-width:850px)').addEventListener('change',close);
+})();
+</script></html>
